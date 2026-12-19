@@ -1,0 +1,19 @@
+metric,value,validation_status,evidence_references
+source_sha256,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a,OBSERVED,vcdb.csv | vcdb_normalized.csv
+raw_record_count,11730,OBSERVED,vcdb.csv | vcdb_normalized.csv
+normalized_record_count,11730,OBSERVED,vcdb.csv | vcdb_normalized.csv
+original_distinct_labels,21,OBSERVED,vcdb.csv | vcdb_normalized.csv
+trimmed_distinct_labels,21,OBSERVED,vcdb.csv | vcdb_normalized.csv
+leading_whitespace_records,0,OBSERVED,vcdb.csv | vcdb_normalized.csv
+trailing_whitespace_records,11498,OBSERVED,vcdb.csv | vcdb_normalized.csv
+records_changed_by_trimming,11498,OBSERVED,vcdb.csv | vcdb_normalized.csv
+whitespace_characters_removed_in_mapping,11498,OBSERVED,vcdb.csv | vcdb_normalized.csv
+unknown_after_trimming,232,OBSERVED,vcdb.csv | vcdb_normalized.csv
+taxonomy_exception_records,191,OBSERVED,vcdb.csv | vcdb_normalized.csv
+taxonomy_review,PENDING,OBSERVED,vcdb.csv | vcdb_normalized.csv
+row_and_identifier_alignment,PASS,PASS,vcdb.csv | vcdb_normalized.csv
+exact_label_mismatches,0,PASS,vcdb.csv | vcdb_normalized.csv
+blank_trimmed_labels,0,PASS,vcdb.csv | vcdb_normalized.csv
+category_collisions,0,PASS,vcdb.csv | vcdb_normalized.csv
+mapping_reconciliation,PASS,PASS,vcdb.csv | vcdb_normalized.csv
+exception_reconciliation,PASS,PASS,vcdb.csv | vcdb_normalized.csv

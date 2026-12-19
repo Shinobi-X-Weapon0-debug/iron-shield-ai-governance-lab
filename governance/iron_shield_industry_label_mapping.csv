@@ -1,0 +1,22 @@
+original_label,original_label_escaped,trimmed_label,leading_characters,trailing_characters,characters_removed_per_record,record_count,proposed_canonical_label,proposal_status,source_sha256
+Healthcare ,'Healthcare ',Healthcare,0,1,1,2852,,NO_PROPOSAL,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+Public ,'Public ',Public,0,1,1,2548,,NO_PROPOSAL,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+Educational ,'Educational ',Educational,0,1,1,1184,,NO_PROPOSAL,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+Finance ,'Finance ',Finance,0,1,1,1135,,NO_PROPOSAL,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+Information ,'Information ',Information,0,1,1,1005,,NO_PROPOSAL,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+Retail ,'Retail ',Retail,0,1,1,592,,NO_PROPOSAL,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+Professional ,'Professional ',Professional,0,1,1,563,,NO_PROPOSAL,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+Manufacturing ,'Manufacturing ',Manufacturing,0,1,1,363,,NO_PROPOSAL,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+Unknown,'Unknown',Unknown,0,0,0,232,,NO_PROPOSAL,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+Other Services ,'Other Services ',Other Services,0,1,1,228,,NO_PROPOSAL,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+Administrative ,'Administrative ',Administrative,0,1,1,215,,NO_PROPOSAL,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+Accomodation ,'Accomodation ',Accomodation,0,1,1,191,Accommodation,PENDING,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+Transportation ,'Transportation ',Transportation,0,1,1,166,,NO_PROPOSAL,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+Trade ,'Trade ',Trade,0,1,1,115,,NO_PROPOSAL,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+Entertainment ,'Entertainment ',Entertainment,0,1,1,104,,NO_PROPOSAL,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+Utilities ,'Utilities ',Utilities,0,1,1,77,,NO_PROPOSAL,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+Real Estate ,'Real Estate ',Real Estate,0,1,1,65,,NO_PROPOSAL,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+Construction ,'Construction ',Construction,0,1,1,42,,NO_PROPOSAL,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+Mining ,'Mining ',Mining,0,1,1,31,,NO_PROPOSAL,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+Management ,'Management ',Management,0,1,1,15,,NO_PROPOSAL,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+Agriculture ,'Agriculture ',Agriculture,0,1,1,7,,NO_PROPOSAL,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
