@@ -14,6 +14,9 @@ PROFILE_REF = "governance/iron_shield_feature_candidate_profile.csv"
 GEOGRAPHIC_COVERAGE_REF = "governance/iron_shield_geographic_coverage_audit.csv"
 GEOGRAPHIC_EXCEPTIONS_REF = "governance/iron_shield_geographic_record_exceptions.csv"
 EXCLUDED_COUNTRY_REGISTER_REF = "governance/iron_shield_excluded_country_code_register.csv"
+JURISDICTION_RECONCILIATION_REF = (
+    "governance/iron_shield_jurisdiction_reconciliation_workpaper.csv"
+)
 INDUSTRY_DEPENDENCY_REF = (
     "governance/iron_shield_industry_code_dependency_audit.csv"
 )
@@ -313,6 +316,10 @@ def main():
     geographic_exceptions_path = ROOT / GEOGRAPHIC_EXCEPTIONS_REF
     excluded_country_register_path = ROOT / EXCLUDED_COUNTRY_REGISTER_REF
 
+    jurisdiction_reconciliation_path = (
+        ROOT / JURISDICTION_RECONCILIATION_REF
+    )
+
     for path in [
         profile_path,
         industry_dependency_path,
@@ -321,6 +328,7 @@ def main():
         geographic_coverage_path,
         geographic_exceptions_path,
         excluded_country_register_path,
+        jurisdiction_reconciliation_path,
     ]:
         require_file(path)
 
@@ -418,6 +426,7 @@ def main():
                         GEOGRAPHIC_COVERAGE_REF,
                         GEOGRAPHIC_EXCEPTIONS_REF,
                         EXCLUDED_COUNTRY_REGISTER_REF,
+                        JURISDICTION_RECONCILIATION_REF,
                     ])
                 if (
                     field_name == "victim.industry.name"
