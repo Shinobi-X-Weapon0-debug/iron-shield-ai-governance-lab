@@ -1,0 +1,6 @@
+source_row_number,source_record_id,source_incident_id,raw_year,raw_month,raw_day,normalized_year,normalized_month,normalized_day,incident_date,classification,reason,source_sha256
+4520,VCDB-1ea4ae3d34e2-004519,1b0d7140-af5b-11e7-b9c1-d3b3b0fdcbd2,2017,NA,15,2017,,15.0,,INCONSISTENT_COMPONENTS,Day present without month,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+4594,VCDB-1ea4ae3d34e2-004593,2f46fa50-a781-11e7-ae18-bd2df8850f54,2017,NA,23,2017,,23.0,,INCONSISTENT_COMPONENTS,Day present without month,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+6518,VCDB-1ea4ae3d34e2-006517,1B523CF6-51BF-408E-B4A3-D729F6177ECC,2016,NA,6,2016,,6.0,,INCONSISTENT_COMPONENTS,Day present without month,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+10583,VCDB-1ea4ae3d34e2-010582,97128b20-45b7-11ed-9a6c-911ade1670b5,2022,2,29,2022,2.0,29.0,,INVALID_CALENDAR_DATE,Day invalid for this year and month,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+11216,VCDB-1ea4ae3d34e2-011215,d7aa3260-b122-11e8-ac9c-a56a5b5fabb0,2018,2,29,2018,2.0,29.0,,INVALID_CALENDAR_DATE,Day invalid for this year and month,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a

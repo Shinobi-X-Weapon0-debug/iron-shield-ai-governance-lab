@@ -1,0 +1,21 @@
+metric,value,validation_status,evidence_references
+source_sha256,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a,OBSERVED,vcdb.csv | vcdb_normalized.csv
+raw_record_count,11730,OBSERVED,vcdb.csv | vcdb_normalized.csv
+normalized_record_count,11730,OBSERVED,vcdb.csv | vcdb_normalized.csv
+DAY_PRECISION,5211,OBSERVED,vcdb.csv | vcdb_normalized.csv
+MONTH_PRECISION,3459,OBSERVED,vcdb.csv | vcdb_normalized.csv
+YEAR_PRECISION,3055,OBSERVED,vcdb.csv | vcdb_normalized.csv
+INCONSISTENT_COMPONENTS,3,OBSERVED,vcdb.csv | vcdb_normalized.csv
+INVALID_CALENDAR_DATE,2,OBSERVED,vcdb.csv | vcdb_normalized.csv
+UNKNOWN_PRECISION,0,OBSERVED,vcdb.csv | vcdb_normalized.csv
+missing_year,0,OBSERVED,vcdb.csv | vcdb_normalized.csv
+missing_month,3058,OBSERVED,vcdb.csv | vcdb_normalized.csv
+missing_day,6514,OBSERVED,vcdb.csv | vcdb_normalized.csv
+missing_complete_date,6519,OBSERVED,vcdb.csv | vcdb_normalized.csv
+exception_record_count,5,OBSERVED,vcdb.csv | vcdb_normalized.csv
+record_count_reconciliation,PASS,PASS,vcdb.csv | vcdb_normalized.csv
+row_and_identifier_alignment,PASS,PASS,vcdb.csv | vcdb_normalized.csv
+component_preservation,PASS,PASS,vcdb.csv | vcdb_normalized.csv
+derived_date_consistency,PASS,PASS,vcdb.csv | vcdb_normalized.csv
+precision_reconciliation,PASS,PASS,vcdb.csv | vcdb_normalized.csv
+exception_review,PENDING,OBSERVED,vcdb.csv | vcdb_normalized.csv
