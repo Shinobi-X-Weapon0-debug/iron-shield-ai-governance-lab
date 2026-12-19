@@ -34,18 +34,57 @@ def main():
 
     raw = pd.read_csv(RAW_FILE, low_memory=False)
     normalized = pd.read_csv(NORMALIZED_FILE, low_memory=False)
+    required_normalized_columns = [
+        "source_row_number",
+        "source_record_id",
+        "incident_id",
+        "jurisdiction",
+    ]
 
+    missing_normalized_columns = [
+        column for column in required_normalized_columns
+        if column not in normalized.columns
+    ]
+
+    if missing_normalized_columns:
+        raise ValueError(
+            "Normalized dataset is missing required columns: "
+            f"{missing_normalized_columns}"
+        )
     if len(raw) != len(normalized):
         raise ValueError(
             "Raw and normalized record counts differ. "
             "Record-level reconciliation cannot proceed safely."
         )
+    expected_row_numbers = pd.Series(
+        range(2, len(raw) + 2),
+        index=normalized.index,
+        dtype="int64",
+    )
 
+    actual_row_numbers = pd.to_numeric(
+        normalized["source_row_number"],
+        errors="coerce",
+    )
+
+    if not actual_row_numbers.equals(expected_row_numbers):
+        raise ValueError(
+            "Normalized source row numbers do not align with raw CSV rows."
+        )
+
+    if not raw["incident_id"].astype("string").equals(
+        normalized["incident_id"].astype("string")
+    ):
+        raise ValueError(
+            "Raw and normalized incident IDs do not align row by row."
+        )
     all_country_fields = sorted(
         column
         for column in raw.columns
         if column.startswith("victim.country.")
     )
+    if not all_country_fields:
+            raise ValueError("No victim.country fields found in raw data.")
 
     included_fields = [
         f"victim.country.{code}"
@@ -56,9 +95,25 @@ def main():
     excluded_fields = sorted(
         set(all_country_fields) - set(included_fields)
     )
+    missing_normalized_country_fields = [
+        column for column in all_country_fields
+        if column not in normalized.columns
+    ]
 
-    if not all_country_fields:
-        raise ValueError("No victim.country fields found in raw data.")
+    if missing_normalized_country_fields:
+        raise ValueError(
+            "Normalized dataset is missing country indicator fields: "
+            f"{missing_normalized_country_fields}"
+        )
+
+    for column in all_country_fields:
+        raw_values = raw[column].astype("string").fillna("")
+        normalized_values = normalized[column].astype("string").fillna("")
+
+        if not raw_values.equals(normalized_values):
+            raise ValueError(
+                f"Country indicator values changed during normalization: {column}"
+            )
 
     included_flags = raw[included_fields].eq(True)
     excluded_flags = raw[excluded_fields].eq(True)
@@ -143,8 +198,9 @@ def main():
 
         exception_rows.append(
             {
-                "source_row_number": idx + 1,
-                "source_record_id": source_record_id,
+                "source_row_number": idx + 2,
+                "source_incident_id": source_record_id,
+                "source_record_id": normalized.at[idx, "source_record_id"],
                 "record_classification": classification,
                 "included_country_codes": "|".join(included_codes),
                 "excluded_country_codes": "|".join(excluded_codes),
@@ -156,6 +212,7 @@ def main():
         exception_rows,
         columns=[
             "source_row_number",
+            "source_incident_id",
             "source_record_id",
             "record_classification",
             "included_country_codes",
