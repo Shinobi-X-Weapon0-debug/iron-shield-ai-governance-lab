@@ -1,0 +1,7 @@
+field,source,proposed_rule,baseline_available,preview_available,additional_available,use_status,normalized_sha256
+jurisdiction,jurisdiction,Preserve Unassigned and do not infer missing values,11730,11730,0,DIAGNOSTIC_ONLY,0d9ef4f481ba5cd3d364698078ae6eaa0b8d98b8beb94e3dd9aec42e05fb451e
+victim.industry.name,victim.industry.name,Trim boundary whitespace only and preserve spelling and Unknown,11730,11730,0,DIAGNOSTIC_ONLY,0d9ef4f481ba5cd3d364698078ae6eaa0b8d98b8beb94e3dd9aec42e05fb451e
+incident_year,timeline.incident.year,"Valid year, month or day precision",5211,11725,6514,DIAGNOSTIC_ONLY,0d9ef4f481ba5cd3d364698078ae6eaa0b8d98b8beb94e3dd9aec42e05fb451e
+incident_month,timeline.incident.month,Valid month or day precision,5211,8670,3459,DIAGNOSTIC_ONLY,0d9ef4f481ba5cd3d364698078ae6eaa0b8d98b8beb94e3dd9aec42e05fb451e
+incident_quarter,timeline.incident.month,Calendar quarter from a valid month or day,5211,8670,3459,DIAGNOSTIC_ONLY,0d9ef4f481ba5cd3d364698078ae6eaa0b8d98b8beb94e3dd9aec42e05fb451e
+incident_day_of_week,incident_date,"Complete valid dates only, Monday is zero",5211,5211,0,DIAGNOSTIC_ONLY,0d9ef4f481ba5cd3d364698078ae6eaa0b8d98b8beb94e3dd9aec42e05fb451e
