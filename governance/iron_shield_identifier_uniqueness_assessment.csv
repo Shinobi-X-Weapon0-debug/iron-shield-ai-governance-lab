@@ -1,0 +1,8 @@
+identifier_fields,complete_records,incomplete_records,distinct_combinations,repeated_groups,records_in_repeated_groups,excess_records,maximum_multiplicity,source_sha256
+incident_id,11730,0,11525,36,241,205,75,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+plus.master_id,11730,0,11567,16,179,163,75,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+victim.victim_id,11393,337,9131,824,3086,2262,873,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+incident_id + plus.master_id,11730,0,11568,15,177,162,75,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+incident_id + victim.victim_id,11393,337,11360,17,50,33,6,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+plus.master_id + victim.victim_id,11393,337,11363,15,45,30,6,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+incident_id + plus.master_id + victim.victim_id,11393,337,11363,15,45,30,6,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a

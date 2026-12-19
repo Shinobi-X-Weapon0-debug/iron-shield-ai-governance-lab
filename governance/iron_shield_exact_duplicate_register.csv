@@ -1,0 +1,5 @@
+group_id,source_row_number,source_record_id,source_incident_id,source_master_id,group_size,distinct_complete_records,distinct_incidents,distinct_masters,distinct_populated_victims,missing_victims,differing_field_count,differing_fields,classification,review_status,source_sha256
+1,8,VCDB-1ea4ae3d34e2-000007,00163384-B4D7-46D5-9E6F-543DFB00F598,00163384-B4D7-46D5-9E6F-543DFB00F598,2,1,1,1,1,0,0,,IDENTICAL_SOURCE_RECORDS,PENDING,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+1,9,VCDB-1ea4ae3d34e2-000008,00163384-B4D7-46D5-9E6F-543DFB00F598,00163384-B4D7-46D5-9E6F-543DFB00F598,2,1,1,1,1,0,0,,IDENTICAL_SOURCE_RECORDS,PENDING,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+2,11106,VCDB-1ea4ae3d34e2-011105,ad2653d0-d3bd-11e8-9659-2bc8d207b0aa,f100b661-46be-40f0-a2ea-d56a997cf0e1,2,1,1,1,1,0,0,,IDENTICAL_SOURCE_RECORDS,PENDING,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
+2,11107,VCDB-1ea4ae3d34e2-011106,ad2653d0-d3bd-11e8-9659-2bc8d207b0aa,f100b661-46be-40f0-a2ea-d56a997cf0e1,2,1,1,1,1,0,0,,IDENTICAL_SOURCE_RECORDS,PENDING,1ea4ae3d34e2ce900965ef2f5f9aaae29a99667fb4b89c7b00b39e01d85e1f3a
