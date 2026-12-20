@@ -6,8 +6,41 @@
 
 IRON SHIELD examines which analyses 11,730 historical incident records from the VERIS Community Database (VCDB) can support. It gives reviewers a way to trace a proposed use of the data back to source records, test how sensitive a finding is to reporting patterns, and identify decisions that require human review.
 
-> **Review status at `5ef6b72`**
+> **Governance status**
 > Independent review is pending. Feature activation is disabled. Model training remains `NOT_APPROVED`, and model leakage has not been tested.
+
+## Explore the dashboard
+
+![Governance overview showing partition exposure and the share of reports with complete dates](docs/images/overview.png)
+
+Start with **Campaigns** to see how one reporting cluster affects a sector trend. Then open **Validation** to check what a split excludes and **Open findings** to see which decisions still need a reviewer.
+
+| Section | Views | What to look for |
+|---|---|---|
+| Workspace | Overview, Incident trends, Geography, Data quality | Compare reported counts by sector and region, then check date precision. A gap in reporting cannot establish zero incidents. |
+| Analysis | Campaigns, Validation | Compare four MOVEit scenarios and nine partition strategies. Look at both overlap and coverage. |
+| Assurance | AI governance, Open findings, Evidence | Expand a proposed use, find its review actions and check local files against the inventory. |
+
+### Run locally or in GitHub Codespaces
+
+From the repository root, use Python 3.11 or later and a Bash terminal. If your environment already has the dependencies, run only the final command.
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt streamlit pytest
+python -m streamlit run streamlit_app.py --server.port=8501
+```
+
+Open [localhost on port 8501](http://localhost:8501) on your own machine. In Codespaces, open **Ports**, find **8501** and select **Open in Browser**. Keep the port private. The app has no built-in login and small group counts can reach the browser. To stop Streamlit, focus the terminal and press **Control + C**.
+
+### Understand the figures
+
+- **Release snapshot** uses saved v1.0.0 results. Changing scenarios displays precomputed comparisons.
+- **Release + local data** adds annual sector counts when the normalized CSV matches its expected checksum. Regional detail also requires the totals to reconcile.
+- **Evidence** shows a UTC check time when inventory results are available. Search for `partition` to inspect the three validation files. Local stability values require all 27 matches and a valid stability table. Otherwise the dashboard uses the release summary.
+
+The **258** tests shown in the dashboard belong to v1.0.0. The [dashboard merge](https://github.com/Shinobi-X-Weapon0-debug/iron-shield-ai-governance-lab/pull/12) passed **274** tests in Codespaces, including 16 dashboard tests. See the [v1.1.0 release notes](docs/v1.1.0.md) for the verification record.
 
 ## How much can one reporting cluster change a trend?
 
@@ -24,6 +57,8 @@ That difference matters when interpreting a spike in reported incidents. A revie
 | Can related records cross a validation split? | Across 100 random splits, an average of 31.14% of test records shared a measured dependency with training records. | [Compare partition strategies](governance/iron_shield_partition_strategy_comparison.csv) for overlap and population coverage. |
 
 Grouping all measured dependencies reduced observed overlap to zero across 100 trials. In 81 of those trials, the test set omitted both the dominant campaign and the largest victim group. Reviewers still need to decide which populations a validation set must cover.
+
+![Validation comparison with all dependencies selected, showing zero measured overlap and the campaign absent in 90 of 100 test sets](docs/images/validation.png)
 
 ## What the evidence permits
 
@@ -44,7 +79,8 @@ The [10 open findings](governance/iron_shield_exception_disposition_proposals.cs
 1. **Source and ingestion** — `data/` and `ingestion/` hold the data workflow. Source record IDs and row numbers connect normalized observations to the raw snapshot.
 2. **Feature preparation** — `intelligence/` contains the preprocessing implementation. The audit compares existing coverage with a diagnostic preview while keeping proposed transformations disabled.
 3. **Governance review** — `governance/` contains audit scripts, evidence tables and decision registers. The [consolidated audit](governance/governance_readiness_audit.py) checks the dataset and pipeline hashes, then replays the exception and suitability audits on temporary copies.
-4. **Regression tests** — `tests/` checks reproducibility, input changes, evidence consistency and preservation of existing reports.
+4. **Dashboard** — [streamlit_app.py](streamlit_app.py) reads the evidence and computes local aggregates in Python. The browser renders the charts, filters and CSV exports. Interactions leave source files and approval decisions unchanged.
+5. **Regression tests** — `tests/` checks reproducibility, input changes, evidence consistency and preservation of existing reports.
 
 ## Reproduce the assessment
 
@@ -57,7 +93,7 @@ From the repository root in a Bash shell, create an isolated environment if need
 ```bash
 python -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements.txt
+python -m pip install -r requirements.txt streamlit pytest
 ```
 
 Check the input files, run the assessment and test the project.
