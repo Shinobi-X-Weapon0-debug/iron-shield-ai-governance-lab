@@ -9,6 +9,10 @@ IRON SHIELD examines which analyses 11,730 historical incident records from the 
 > **Governance status**
 > Independent review is pending. Feature activation is disabled. Model training remains `NOT_APPROVED`, and model leakage has not been tested.
 
+## Licensing
+
+Original software, tests and associated software documentation are available under the [MIT License](LICENSE). See [third-party notices](NOTICE.md) for the map and dependencies. [Data attribution and reuse](DATA_LICENSE.md) covers VCDB and its adaptations separately. The software licence grants no rights to third-party data or branding.
+
 ## Explore the dashboard
 
 ![Governance overview showing partition exposure and the share of reports with complete dates](docs/images/overview.png)
